@@ -18,7 +18,7 @@
         self.nixosModules.display-manager
         self.nixosModules.powersave
         self.nixosModules.kde-connect
-        self.nixosModules.ollama
+        # self.nixosModules.ollama
         self.nixosModules.niri
         self.nixosModules.noctalia-greeter
         self.nixosModules.unstable
@@ -37,7 +37,7 @@
       boot.kernelParams = [ ];
       boot.kernelPackages = pkgs.linuxPackages_latest;
 
-      hardware.tuxedo-drivers.enable = true;
+      hardware.tuxedo-drivers.enable = false;
       # hardware.tuxedo-rs.enable = true;
 
       boot = {
@@ -157,8 +157,6 @@
         glib
         python3
         podman-compose
-        opencode
-        aider-chat
       ];
 
       # This value determines the NixOS release from which the default
